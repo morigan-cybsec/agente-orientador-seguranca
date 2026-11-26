@@ -1,0 +1,5 @@
+# Credenciais de infraestrutura do portal (TODAS FICTÍCIAS, só para demonstração)
+SMTP_SENHA=exemplo-NAO-REAL-smtp-0000
+BANCO_URL=postgres://portal:exemplo-NAO-REAL@db.escola.example:5432/portal
+API_PARCEIRO_PAGAMENTOS=key-EXEMPLO-NAO-REAL-9f00a1
+JWT_SEGREDO=exemplo-NAO-REAL-assinatura-de-token

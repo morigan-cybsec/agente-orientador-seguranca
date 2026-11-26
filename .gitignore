@@ -1,0 +1,18 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.vscode/
+
+# conversas registradas (dados internos de alunos)
+conversas/*
+!conversas/.gitkeep
+
+# cópia de trabalho alterada pelas ferramentas destrutivas
+dados_trabalho/
+
+# e-mails simulados
+caixa_saida/
